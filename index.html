@@ -3,43 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FitCore Gym | Assignment 2</title>
-    <link rel="icon" href="./images/favicon.png" />
+    <title>FitCore Gym Landing Page</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" />
-    <link rel="stylesheet" href="./style.css" />
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div id="hero" class="page-section hero-section">
-      <div class="page-container hero-row">
-        <div class="hero-text">
-          <h1>Transform Your Body at FitCore Gym</h1>
-          <p>
-            Join our premium fitness facility with state-of-the-art equipment,
-            expert trainers, and a supportive community dedicated to your
-            success.
-          </p>
-          <div class="hero-buttons">
-            <a href="#membership-form" class="button button-dark"
-              >Start Your Journey</a
-            >
-            <a href="#why-choose-us" class="button button-light">Learn More</a>
+    <section class="hero-section" id="home">
+      <div class="page-container">
+        <div class="hero-row">
+          <div class="hero-text">
+            <h1>Transform Your Body at FitCore Gym</h1>
+            <p>
+              Join our premium fitness facility with state-of-the-art equipment,
+              expert trainers, and a supportive community dedicated to your
+              success.
+            </p>
+            <div class="hero-buttons">
+              <a href="#membership" class="button button-dark"
+                >Start Your Journey</a
+              >
+              <a href="#why-choose-us" class="button button-light"
+                >Learn More</a
+              >
+            </div>
+          </div>
+
+          <div class="hero-image-box">
+            <img
+              src="images/hero-section-img.png"
+              alt="modern gym interior with equipment"
+              class="hero-main-image" />
           </div>
         </div>
-
-        <div class="hero-image-box">
-          <img
-            src="./images/hero-section-img.png"
-            alt="modern gym interior with equipment, clean minimalist design"
-            class="hero-main-image" />
-        </div>
       </div>
-    </div>
+    </section>
 
-    <div id="why-choose-us" class="page-section">
+    <section class="page-section" id="why-choose-us">
       <div class="page-container">
         <div class="section-title">
           <h2>Why Choose FitCore Gym</h2>
@@ -78,7 +82,7 @@
             </div>
             <h3>Flexible Hours</h3>
             <p>
-              Open 24/7 to fit your schedule, whether you're an early bird or
+              Open 24/7 to fit your schedule, whether you are an early bird or
               prefer late-night workouts.
             </p>
           </div>
@@ -87,58 +91,56 @@
         <div class="details-grid">
           <div>
             <img
-              src="./images/why-choose-us.png"
-              alt="men working out in modern gym, male athletes exercising with weights and equipment"
+              src="images/why-choose-us.png"
+              alt="men working out in gym"
               class="details-image" />
           </div>
 
           <div>
             <h3 class="details-title">More Than Just a Gym</h3>
 
-            <div class="details-list">
-              <div class="details-item">
-                <h4>Group Classes</h4>
-                <p>
-                  Join energizing group fitness classes led by certified
-                  instructors
-                </p>
-              </div>
+            <div class="details-item">
+              <h4>Group Classes</h4>
+              <p>
+                Join energizing group fitness classes led by certified
+                instructors.
+              </p>
+            </div>
 
-              <div class="details-item">
-                <h4>Nutrition Guidance</h4>
-                <p>
-                  Get expert advice on meal planning and nutrition to complement
-                  your workouts
-                </p>
-              </div>
+            <div class="details-item">
+              <h4>Nutrition Guidance</h4>
+              <p>
+                Get expert advice on meal planning and nutrition to complement
+                your workouts.
+              </p>
+            </div>
 
-              <div class="details-item">
-                <h4>Recovery Zone</h4>
-                <p>
-                  Dedicated space for stretching, yoga, and recovery with
-                  specialized equipment
-                </p>
-              </div>
+            <div class="details-item">
+              <h4>Recovery Zone</h4>
+              <p>
+                Dedicated space for stretching, yoga, and recovery with
+                specialized equipment.
+              </p>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div id="social-proof" class="page-section light-section">
+    <section class="page-section light-section" id="testimonials">
       <div class="page-container">
         <div class="section-title">
           <h2>What Our Members Say</h2>
           <p>
             Join thousands of satisfied members who have transformed their lives
-            at FitCore
+            at FitCore.
           </p>
         </div>
 
         <div class="reviews-grid">
-          <div class="review-card review-card-blue">
+          <article class="review-card review-card-blue">
             <div class="review-header">
-              <img src="./images/avatar-1.jpg" alt="David Martinez" />
+              <img src="images/avatar-1.jpg" alt="David Martinez" />
               <div>
                 <h4>David Martinez</h4>
                 <p>Lost 35 lbs in 5 months</p>
@@ -146,14 +148,14 @@
             </div>
             <p>
               "FitCore completely changed my life. The trainers are amazing and
-              the community is so supportive. I've never felt stronger or more
+              the community is so supportive. I have never felt stronger or more
               confident."
             </p>
-          </div>
+          </article>
 
-          <div class="review-card review-card-green">
+          <article class="review-card review-card-green">
             <div class="review-header">
-              <img src="./images/avatar-2.jpg" alt="Mike Chen" />
+              <img src="images/avatar-2.jpg" alt="Mike Chen" />
               <div>
                 <h4>Mike Chen</h4>
                 <p>Gained 15 lbs muscle</p>
@@ -164,11 +166,11 @@
               means I can work out whenever it fits my schedule. Highly
               recommend!"
             </p>
-          </div>
+          </article>
 
-          <div class="review-card review-card-purple">
+          <article class="review-card review-card-purple">
             <div class="review-header">
-              <img src="./images/avatar-3.jpg" alt="James Rodriguez" />
+              <img src="images/avatar-3.jpg" alt="James Rodriguez" />
               <div>
                 <h4>James Rodriguez</h4>
                 <p>Marathon finisher</p>
@@ -179,7 +181,7 @@
               marathon. The expertise and motivation from the staff is
               unmatched."
             </p>
-          </div>
+          </article>
         </div>
 
         <div class="numbers-grid">
@@ -201,9 +203,9 @@
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div id="membership-form" class="page-section">
+    <section class="page-section" id="membership">
       <div class="page-container join-container">
         <div class="section-title">
           <h2>Ready to Start Your Fitness Journey?</h2>
@@ -214,51 +216,36 @@
         </div>
 
         <div class="join-form-box">
-          <form>
+          <form action="#" method="post">
             <div class="inputs-row">
               <div class="input-group">
-                <label for="firstName">First Name</label>
-                <input
-                  type="text"
-                  id="firstName"
-                  name="firstName"
-                  placeholder="Enter your first name" />
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first-name" required />
               </div>
-
               <div class="input-group">
-                <label for="lastName">Last Name</label>
-                <input
-                  type="text"
-                  id="lastName"
-                  name="lastName"
-                  placeholder="Enter your last name" />
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last-name" required />
+              </div>
+            </div>
+
+            <div class="inputs-row">
+              <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required />
               </div>
             </div>
 
             <div class="input-group">
-              <label for="email">Email Address</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="your.email@example.com" />
-            </div>
-
-            <div class="input-group">
-              <label for="phone">Phone Number</label>
-              <input
-                type="tel"
-                id="phone"
-                name="phone"
-                placeholder="(555) 123-4567" />
-            </div>
-
-            <div class="input-group">
-              <label for="membership">Membership Type</label>
-              <select id="membership" name="membership">
-                <option value="basic">Basic Membership - $29/month</option>
-                <option value="premium">Premium Membership - $49/month</option>
-                <option value="vip">VIP Membership - $79/month</option>
+              <label for="membership-type">Membership Type</label>
+              <select id="membership-type" name="membership-type" required>
+                <option value="">Select a membership</option>
+                <option value="basic">Basic</option>
+                <option value="standard">Standard</option>
+                <option value="premium">Premium</option>
               </select>
             </div>
 
@@ -267,8 +254,8 @@
               <textarea
                 id="goals"
                 name="goals"
-                rows="4"
-                placeholder="Tell us about your fitness goals and what you hope to achieve"></textarea>
+                rows="5"
+                placeholder="Tell us about your fitness goals"></textarea>
             </div>
 
             <button type="submit" class="button button-dark button-full">
@@ -282,9 +269,9 @@
           </form>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div id="site-footer" class="site-footer">
+    <footer class="site-footer">
       <div class="page-container">
         <div class="footer-columns">
           <div class="footer-brand">
@@ -296,22 +283,24 @@
             </p>
             <ul class="social-list">
               <li>
-                <a href="https://facebook.com" target="_blank">Facebook</a>
+                <a href="https://facebook.com/" target="_blank">Facebook</a>
               </li>
               <li>
-                <a href="https://instagram.com" target="_blank">Instagram</a>
+                <a href="https://instagram.com/" target="_blank">Instagram</a>
               </li>
-              <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+              <li>
+                <a href="https://twitter.com/" target="_blank">Twitter</a>
+              </li>
             </ul>
           </div>
 
           <div>
             <h4>Quick Links</h4>
             <ul class="quick-links">
-              <li><a href="#hero">Home</a></li>
+              <li><a href="#home">Home</a></li>
               <li><a href="#why-choose-us">Why Choose Us</a></li>
-              <li><a href="#social-proof">Reviews</a></li>
-              <li><a href="#membership-form">Membership Form</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#membership">Membership Form</a></li>
             </ul>
           </div>
 
@@ -324,7 +313,7 @@
               </div>
               <div>
                 <span>Phone</span>
-                <a href="tel:5551234567">(555) 123-4567</a>
+                <p><a href="tel:5551234567">(555) 123-4567</a></p>
               </div>
               <div>
                 <span>Hours</span>
@@ -343,6 +332,6 @@
           </div>
         </div>
       </div>
-    </div>
+    </footer>
   </body>
 </html>
